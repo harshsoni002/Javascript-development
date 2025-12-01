@@ -1,0 +1,10 @@
+#btn{
+    margin-left: 20%;
+    color: red;
+    background-color: blue;
+}
+#btn:hover{
+cursor: pointer;
+color: blanchedalmond;
+background-color: blueviolet;
+}

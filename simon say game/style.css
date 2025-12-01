@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+body{
+    text-align: center;
+    /* margin: auto; */
+    /* padding: auto; */
+}
+.flash{
+    background-color: white !important;
+}
+.m{
+    border: 2PX solid black;
+    height: 600px;
+    /* display: flex; */
+    /* align-items: center; */
+/* justify-content: center; */
+gap: 5PX;
+}
+.a{
+    height: 200px;
+    width: 200px;
+    border: 8px solid black;
+    border-radius: 20%;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+
+}
+.yellow{
+    background-color: yellow;
+}
+.red{
+    background-color: red;
+}
+.green{
+    background-color: green;
+}
+.purple{
+    background-color: purple;
+}
+.userflash{
+    background-color: green;
+}

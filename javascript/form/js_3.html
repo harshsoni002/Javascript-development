@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <style>
+    form{
+      width: 300px;
+      height: 250px;
+      border: 2px solid black;
+      background:skyblue;
+      margin-top: 150px;
+      border-radius: 15px;
+    }
+    .body{
+      height: 600px;
+      width: 100%;
+      background: blanchedalmond;
+      border: 2px solid;
+      display: flex;
+      justify-content: center;
+    }
+    /* #usermame:hover{
+      box-shadow: 5px 5px 5px 5px black;
+
+    } */
+
+    #username{
+      margin-top: 30px;
+      border-radius: 5px;
+    }
+    #email{
+      margin-left: 26px;
+      border-radius: 5px;
+    }
+    #password{
+      margin-left: 2px;
+      border-radius: 5px;
+    }
+    #submit{
+      margin-left: 110px;
+      margin-top: 10px;
+      border-radius: 5px;
+      background: rgb(192, 98, 40);
+      color: white;
+    }
+    #Moblie{
+      /* margin-left: 2px; */
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="body">
+  <form id="myForm" method="post">
+    <label for="username">Username :</label>
+    <input type="text" id="username" name="username" placeholder="enter user name" required>
+    <br><br>
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" placeholder="enter the email" required>
+    <br><br>
+
+    <label for="password">Password :</label>
+    <input type="password" id="password" name="password" placeholder="enter the password" required>
+    <br><br>
+    <label for="Mobile">Mobile No:</label>
+    <input type="text" id="Moblie" name="Mobile" placeholder="enter the moble number" required>
+    <br><br>
+
+    <button type="submit" id="submit">Submit</button>
+    <p id="errorMessage" style="color: red;"></p>
+  </form>
+</div>
+</body>
+</html>
+    <script>
+document.getElementById('myForm').addEventListener('submit', function (e) {
+  e.preventDefault(); 
+
+  const username = document.getElementById('username').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value.trim();
+  const errorMessage = document.getElementById('errorMessage');
+  const mobile = document.getElementById('Moblie').value.trim();
+
+  let isValid = true;
+  errorMessage.textContent = 'submitted successfully'; 
+
+  // Validate username
+  if (username.length < 3) {
+    errorMessage.textContent += 'Username must be at least 3 characters long.\n';
+    isValid = false;
+  }
+
+  // Validate email (basic pattern)
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+    errorMessage.textContent += 'Invalid email address.\n';
+    isValid = false;
+  }
+
+  // Validate password
+  if (password.length < 6) {
+    errorMessage.textContent += 'Password must be at least 6 characters long.\n';
+    isValid = false;
+  }
+// Vallidate mobile number
+  if(mobile.length<11){
+    errorMessage.textContent = 'Mobile number must be at least 10 digits long.\n';
+    isValid = false;
+  }
+
+  if (isValid) {
+    alert('Form submitted successfully!');
+  }
+});
+
+
+    </script>
+</body>
+</html>

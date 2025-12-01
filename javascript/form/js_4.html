@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post" id="form">
+        <label for="email">Email Id:</label>
+        <input type="email" placeholder="enter your email" class="email" id="email" required><br>
+        <label for="password">Password:</label>
+        <input type="password" placeholder="enter the password" id="password" class="password" required><br>
+        <button type="submit" id="button" class="button">Submit</button>
+    </form>
+    <div id="show_message"></div> <!-- Added a div to display messages -->
+    
+    <script>
+        document.getElementById('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
+            const show_message = document.getElementById('show_message'); // Corrected variable name
+
+            let iftrue = true;
+            show_message.textContent = "Submitted successfully. ";
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+                show_message.textContent += 'Invalid email id. ';
+                iftrue = false;
+            }
+            if (password.length < 6) {
+                show_message.textContent += 'Password must be at least 6 characters long. ';
+                iftrue = false;
+            }
+            if (iftrue) {
+                alert('Form submitted successfully');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+
+  "Harsh":{
+    "name":"harsh",
+    "followers":25000,
+    "following":5,
+  
+  "posts": [
+    {
+      "caption": "Sunset at the Bali beaches 🌅✨",
+      "image": "https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg",
+      "likes": 1200,
+      "comments": 89
+    },
+    {
+     
+      "caption": "The best pizza in town! 🍕🔥",
+      "image": "https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg",
+      "likes": 987,
+      "comments": 45
+    },
+    {
+      
+      "caption": "No excuses 💪🏽 Start today!",
+      "image": "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg",
+      "likes": 1520,
+      "comments": 102
+    },
+    {
+     
+      "caption": "Meet Bruno 🐶❤️",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "likes": 2343,
+      "comments": 150
+    
+    },
+    {
+     
+      "caption": "Mountain mornings are magical 🏔️❄️",
+      "image": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg",
+      "likes": 3150,
+      "comments": 210
+
+    }
+  ]
+}
+}
